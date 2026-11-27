@@ -1,0 +1,64 @@
+{
+  "mahasiswa": {
+    "nama": "Jeff Frederick Otniel Purba",
+    "nim": "2501010325",
+    "kelas": "F",
+    "repositori": "https://github.com/jeffrederick/uts_dam_jeff"
+  },
+  "checklist_9_butir": [
+    {
+      "no": 1,
+      "butir": "Lisensi & Hak Penggunaan Data",
+      "status": "Terpenuhi",
+      "bukti": "CC BY 4.0 & CC BY-SA 4.0 tercatat pada README.md dan data/proces/provenance.json"
+    },
+    {
+      "no": 2,
+      "butir": "URL Spesifik & Kewajaran Angka Dataset",
+      "status": "Terpenuhi",
+      "bukti": "URL halaman dataset spesifik Satu Data Bali tercantum dengan nilai kunjungan dan TPK yang wajar"
+    },
+    {
+      "no": 3,
+      "butir": "Kepatuhan robots.txt & Larangan Situs",
+      "status": "Terpenuhi",
+      "bukti": "robots.txt Wikipedia True dan bebas dari situs OTA, media sosial, serta Google Maps"
+    },
+    {
+      "no": 4,
+      "butir": "Identitas Request (User-Agent)",
+      "status": "Terpenuhi",
+      "bukti": "Header User-Agent memuat email kampus 2501010325@instiki.ac.id"
+    },
+    {
+      "no": 5,
+      "butir": "Batas Waktu (timeout), Jeda & Retry",
+      "status": "Terpenuhi",
+      "bukti": "Menerapkan timeout=20, jeda 1.5 detik antar-request, dan retry pada API"
+    },
+    {
+      "no": 6,
+      "butir": "Perlindungan Privasi (PII & Quasi-Identifier)",
+      "status": "Terpenuhi",
+      "bukti": "Data agregat wilayah/bulan; tidak ditemukan kolom PII langsung"
+    },
+    {
+      "no": 7,
+      "butir": "Keamanan Kredensial & Token",
+      "status": "Terpenuhi",
+      "bukti": "Tidak ada API key/token hardcode di notebook"
+    },
+    {
+      "no": 8,
+      "butir": "Keutuhan Berkas Mentah & Hash MD5",
+      "status": "Terpenuhi",
+      "bukti": "Hash MD5 seluruh berkas di data/raw tersimpan di data/proces/provenance.json"
+    },
+    {
+      "no": 9,
+      "butir": "Keaslian Pengerjaan & Bebas Duplikasi",
+      "status": "Terpenuhi",
+      "bukti": "Hasil merge tervalidasi many_to_one dengan 0 duplikat baris"
+    }
+  ]
+}

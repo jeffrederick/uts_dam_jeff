@@ -1,0 +1,63 @@
+{
+  "mata_kuliah": "Data Acquisition & Management (Kelas F)",
+  "mahasiswa": {
+    "nama": "Jeff Frederick Otniel Purba",
+    "nim": "2501010325",
+    "email_kampus": "2501010325@instiki.ac.id",
+    "repositori": "https://github.com/jeffrederick/uts_dam_jeff"
+  },
+  "sumber": [
+    {
+      "id": "sumber_csv",
+      "jenis": "Berkas Dataset Terbuka (CSV)",
+      "judul": "Kunjungan Wisatawan dan Tingkat Penghunian Kamar Hotel Bintang Provinsi Bali",
+      "url_sumber": "https://balisatudata.baliprov.go.id/dataset/kunjungan-wisatawan-dan-tingkat-penghunian-kamar-hotel-bintang-provinsi-bali",
+      "berkas_raw": "data/raw/kunjungan_wisatawan_tpk_bali_2025.csv",
+      "berkas_proces": "data/proces/kunjungan_wisatawan_tpk_bali_2025_bersih.csv",
+      "tanggal_akses": "2026-11-27T17:10:00+08:00",
+      "lisensi": "Creative Commons Attribution 4.0 International (CC BY 4.0) - Satu Data Bali",
+      "md5_raw": "7d9523a82d0e06ab4a634fe4769899d7",
+      "ukuran_raw_byte": 7798,
+      "jumlah_baris_raw": 108
+    },
+    {
+      "id": "sumber_api",
+      "jenis": "API Publik (JSON)",
+      "judul": "Open-Meteo Weather Forecast API",
+      "url_sumber": "https://open-meteo.com/en/docs",
+      "endpoint": "https://api.open-meteo.com/v1/forecast",
+      "berkas_raw": "data/raw/api_open_meteo_cuaca_bali.json",
+      "berkas_proces": "data/proces/api_cuaca_bali_bersih.json",
+      "tanggal_akses": "2026-11-27T17:10:00+08:00",
+      "lisensi": "CC BY 4.0 (Open-Meteo)",
+      "md5_raw": "3f0219e9ff3f2675bbd18ea6dc0a6d2f",
+      "ukuran_raw_byte": 6093,
+      "jumlah_baris_normalisasi": 36
+    },
+    {
+      "id": "sumber_scraping",
+      "jenis": "Web Scraping Halaman Statis (HTML & JSON)",
+      "judul": "Daftar kabupaten dan kota di Bali - Wikipedia bahasa Indonesia",
+      "url_sumber": "https://id.wikipedia.org/wiki/Daftar_kabupaten_dan_kota_di_Bali",
+      "url_robots_txt": "https://id.wikipedia.org/robots.txt",
+      "robots_txt_allowed": true,
+      "berkas_raw_html": "data/raw/scraping_wilayah_bali.html",
+      "berkas_raw_json": "data/raw/scraping_wilayah_bali.json",
+      "berkas_proces_html": "data/proces/scraping_wilayah_bali_bersih.html",
+      "tanggal_akses": "2026-11-27T17:10:00+08:00",
+      "lisensi": "CC BY-SA 4.0 (Wikimedia Foundation)",
+      "md5_raw_html": "8e83f29955236b8ea727506a7a6a5eb6",
+      "md5_raw_json": "175b378e11598e41bb80b67ce947cd74",
+      "jumlah_baris_tabel": 9
+    }
+  ],
+  "hasil_gabungan": {
+    "berkas_gabungan": "data/proces/data_gabungan_pariwisata_bali.csv",
+    "kunci_merge": "kabupaten_kota",
+    "parameter_validate": "many_to_one",
+    "jumlah_baris": 108,
+    "jumlah_kolom": 17,
+    "jumlah_duplikat": 0,
+    "md5_gabungan": "d35a5bc7b68439db88a7aebce3f8f5a2"
+  }
+}

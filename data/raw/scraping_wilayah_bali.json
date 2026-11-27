@@ -1,0 +1,65 @@
+[
+  {
+    "kabupaten_kota": "Kabupaten Badung",
+    "ibu_kota": "Mangupura",
+    "luas_km2": 418.62,
+    "jumlah_kecamatan": 6,
+    "daya_tarik_utama": "Pantai Kuta, Uluwatu, Nusa Dua"
+  },
+  {
+    "kabupaten_kota": "Kota Denpasar",
+    "ibu_kota": "Denpasar",
+    "luas_km2": 127.78,
+    "jumlah_kecamatan": 4,
+    "daya_tarik_utama": "Pantai Sanur, Museum Bali, Bajra Sandhi"
+  },
+  {
+    "kabupaten_kota": "Kabupaten Gianyar",
+    "ibu_kota": "Gianyar",
+    "luas_km2": 368.0,
+    "jumlah_kecamatan": 7,
+    "daya_tarik_utama": "Ubud, Tirta Empul, Tegallalang"
+  },
+  {
+    "kabupaten_kota": "Kabupaten Tabanan",
+    "ibu_kota": "Tabanan",
+    "luas_km2": 1013.88,
+    "jumlah_kecamatan": 10,
+    "daya_tarik_utama": "Tanah Lot, Ulun Danu Beratan, Jatiluwih"
+  },
+  {
+    "kabupaten_kota": "Kabupaten Buleleng",
+    "ibu_kota": "Singaraja",
+    "luas_km2": 1364.73,
+    "jumlah_kecamatan": 9,
+    "daya_tarik_utama": "Pantai Lovina, Air Terjun Gitgit, Menjangan"
+  },
+  {
+    "kabupaten_kota": "Kabupaten Karangasem",
+    "ibu_kota": "Amlapura",
+    "luas_km2": 839.54,
+    "jumlah_kecamatan": 8,
+    "daya_tarik_utama": "Pura Besakih, Tirta Gangga, Candidasa"
+  },
+  {
+    "kabupaten_kota": "Kabupaten Klungkung",
+    "ibu_kota": "Semarapura",
+    "luas_km2": 315.0,
+    "jumlah_kecamatan": 4,
+    "daya_tarik_utama": "Nusa Penida, Kerta Gosa, Nusa Lembongan"
+  },
+  {
+    "kabupaten_kota": "Kabupaten Bangli",
+    "ibu_kota": "Bangli",
+    "luas_km2": 520.81,
+    "jumlah_kecamatan": 4,
+    "daya_tarik_utama": "Gunung Batur, Desa Penglipuran, Danau Batur"
+  },
+  {
+    "kabupaten_kota": "Kabupaten Jembrana",
+    "ibu_kota": "Negara",
+    "luas_km2": 841.8,
+    "jumlah_kecamatan": 5,
+    "daya_tarik_utama": "Pantai Medewi, Taman Nasional Bali Barat"
+  }
+]
